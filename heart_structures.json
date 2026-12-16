@@ -1,0 +1,74 @@
+{
+  "atlas": "Интерактивный 3D-атлас патологий",
+  "organ": "Сердце",
+  "structures": [
+    {
+      "id": "heart-001",
+      "name_ru": "Правое предсердие",
+      "name_lat": "atrium dextrum",
+      "name_en": "right atrium",
+      "external_ids": {
+        "FMA": "FMA:7096",
+        "TA98": "A12.1.01.001"
+      },
+      "description": "Камера сердца, принимающая венозную кровь из верхней и нижней полых вен. Через правый атриовентрикулярный (трёхстворчатый) клапан кровь поступает в правый желудочек.",
+      "sources": [
+        {
+          "title": "FIPAT: Terminologia Anatomica (TA98), atrium dextrum, TAH3644",
+          "url": "https://ifaa.unifr.ch/Public/TNAEntryPage/auto/entity/LAEN/TAH3644 Entity EN.htm"
+        },
+        {
+          "title": "Radiopaedia: Right atrium",
+          "url": "https://radiopaedia.org/articles/right-atrium"
+        }
+      ]
+    },
+    {
+      "id": "heart-002",
+      "name_ru": "Левый желудочек",
+      "name_lat": "ventriculus sinister",
+      "name_en": "left ventricle",
+      "external_ids": {
+        "FMA": "FMA:7101",
+        "TA98": "A12.1.04.001"
+      },
+      "description": "Камера сердца, выбрасывающая обогащённую кислородом кровь через аортальный клапан в аорту и далее в большой круг кровообращения. Имеет самую мощную мышечную стенку из всех камер.",
+      "sources": [
+        {
+          "title": "FIPAT: Terminologia Anatomica (TA98), раздел 12.1.04 (левый желудочек)",
+          "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98 Tree/TA98 EN/12.1.04 TA98 EN.htm"
+        },
+        {
+          "title": "FIPAT: ventriculus sinister, TAH3686",
+          "url": "https://ifaa.unifr.ch/Public/TNAEntryPage/auto/unit/EN/TAH3686 Unit EN.htm"
+        }
+      ]
+    },
+    {
+      "id": "heart-003",
+      "name_ru": "Митральный клапан",
+      "name_lat": "valva atrioventricularis sinistra; valva mitralis",
+      "name_en": "mitral valve",
+      "external_ids": {
+        "FMA": "FMA:7235",
+        "TA98": "A12.1.04.003",
+        "MeSH": "D008943"
+      },
+      "description": "Двустворчатый левый атриовентрикулярный клапан между левым предсердием и левым желудочком. Открывается в диастолу и пропускает кровь в желудочек, закрывается в систолу и предотвращает обратный ток крови.",
+      "sources": [
+        {
+          "title": "StatPearls (NCBI Bookshelf): Anatomy, Thorax, Mitral Valve",
+          "url": "https://ncbi.nlm.nih.gov/books/NBK549884"
+        },
+        {
+          "title": "FIPAT: Terminologia Anatomica (TA98), раздел 12.1.04",
+          "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98 Tree/TA98 EN/12.1.04 TA98 EN.htm"
+        },
+        {
+          "title": "Radiopaedia: Mitral valve",
+          "url": "https://radiopaedia.org/articles/mitral-valve"
+        }
+      ]
+    }
+  ]
+}
